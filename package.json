@@ -1,0 +1,22 @@
+{
+  "name": "final-practice",
+  "private": true,
+  "version": "0.0.0",
+  "homepage": "https://<본인_GitHub_아이디>.github.io/final-practice",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "oxlint": "^1.97.0",
+    "vite": "^8.4.3"
+  }
+}
